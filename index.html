@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Лабораторная №5 | DOM & JS</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body><header><div><h1>Лабораторная работа № 5</h1><p>Работа с JavaScript и DOM</p></div></header>
+<main><nav aria-label="Задания"><a href="#clicks">Счётчик</a><a href="#filtering">Поиск</a><a href="#product">Товар</a><a href="#todo">Задачи</a></nav><div class="workspace">
+<section id="clicks"><div><h2>Счётчик кликов</h2><p>Количество нажатий</p></div><div class="click-area"><strong id="total" aria-live="polite">0</strong><button id="tap">Нажать</button></div></section>
+<section id="filtering"><div><h2>Фильтрация списка</h2><label for="search">Поиск фруктов</label><input id="search" placeholder="Введите название"></div><div><ul id="options"><li>Банан</li><li>Яблоко</li><li>Груша</li><li>Апельсин</li></ul><p id="no-match" hidden>Ничего не найдено</p></div></section>
+<section id="product"><h2>Динамическая карточка товара</h2><div id="dynamic"></div></section>
+<section id="todo"><div><h2>Список задач</h2><form id="add-form"><label for="entry">Что нужно сделать?</label><input id="entry" placeholder="Записать задачу" required><button>Добавить задачу</button></form></div><div><ul id="todo-items"></ul><p id="no-tasks">Задач пока нет.</p></div></section>
+</div></main></body></html>
